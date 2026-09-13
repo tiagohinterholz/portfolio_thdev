@@ -3,7 +3,7 @@
     <header class="navbar" :class="{ scrolled: isScrolled }">
       <div class="navbar-inner container">
         <a href="#home" class="navbar-logo">
-          <img src="./assets/images/brand.jpeg" alt="Dev TH Logo" class="logo-img" />
+          <img src="./assets/images/brand.jpeg" alt="TH Dev Logo" class="logo-img" />
         </a>
         <nav class="navbar-links">
           <a v-for="link in navLinks" :key="link.id" :href="'#' + link.id" class="nav-link" :class="{ active: activeSection === link.id }">
@@ -33,7 +33,7 @@
 
     <footer class="footer">
       <div class="container footer-inner">
-        <img src="./assets/images/brand.jpeg" alt="Dev TH" class="footer-logo" />
+        <img src="./assets/images/brand.jpeg" alt="TH Dev" class="footer-logo" />
         <p class="footer-text">
           &copy; {{ new Date().getFullYear() }} Tiago Hinterholz. Feito com Vue 3.
         </p>
