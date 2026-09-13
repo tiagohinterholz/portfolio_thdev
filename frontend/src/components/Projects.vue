@@ -57,7 +57,7 @@ const projects = [
     stack: ['Django', 'DRF', 'PostgreSQL', 'React', 'Docker'],
     githubBackend: 'https://github.com/tiagohinterholz/factory_backend',
     githubFrontend: 'https://github.com/tiagohinterholz/factory_frontend',
-    demo: 'https://res.cloudinary.com/okkjzc4a/video/upload/v1785352361/factory-demo_zrj5fx.webm',
+    demo: 'https://res.cloudinary.com/okkjzc4a/video/upload/v1789266453/demo-autoflow_qaiwig.mp4',
   },
   {
     icon: '🔨',
